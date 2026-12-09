@@ -124,6 +124,7 @@ learning_accuracy.png
 
 - 作者：李云舟（2025681110）
 - 报告：`Project2_Report_李云舟.pdf`（7 页，中文）
-- GitHub 仓库：**提交前填写**（推送后把地址写在此处，并确保助教和老师可访问）
+- GitHub 仓库：<https://github.com/Lyzz-11/szu-python-project2-iris-visualization>
+- 仓库为 Public，助教和老师可直接访问
 
 推送步骤见 `GITHUB_SETUP.md`。
